@@ -11,7 +11,7 @@ Enchantery also adds eight new curses and one new enchantment.
 
 ### Enchantments
 - **Soulbound**
-An enchantment that can be applied to any item with a durability. If a player dies while this item is in their inventory, it will remain in their inventory after they respawn but whatever durability it had before the death will be reduced by half. Not compatible with Mending by default
+An enchantment that can be applied to any item with a durability. If a player dies while an item with this enchantment this item is in their inventory, it will remain in their inventory after they respawn but whatever durability it had before the death will be reduced by half. Not compatible with Mending by default
 
 <details>
 
