@@ -106,6 +106,5 @@ Anvils can no longer be used to apply enchanted books to items. Anvils can also 
 
 
 ## Misc
-
--Arrow inaccuracy has been removed.
--All items that have durability can now be enchanted at an enchanting table that weren't able to be before (flint & steel, carrot on a stick).
+- Arrow inaccuracy has been removed.
+- All items that have durability can now be enchanted at an enchanting table that weren't able to be before (flint & steel, carrot on a stick).
