@@ -1,4 +1,4 @@
-# The Enchantery Mod:
+# The Enchantery Mod
 
 ## Enchanted Books
 - Enchantments are now divided into groups that determine how they can be obtained. These groups are `Basic`, `Specialty`, and `Arcane`. 
