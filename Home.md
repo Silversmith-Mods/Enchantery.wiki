@@ -13,7 +13,7 @@ An enchantment that can be applied to any item with a durability. If a player di
 
   <summary>List of how and where Vanilla Enchanted Books are obtained</summary>
 
-`Basic` Enchantments:
+`Basic` Enchantments (Enchanting table by default):
 
 - Unbreaking
 - Protection
@@ -22,7 +22,7 @@ An enchantment that can be applied to any item with a durability. If a player di
 - Impaling
 - Power
 
-`Specialty` Enchantments:
+`Specialty` Enchantments (Obtainable from villager trading):
 
 - Blast prot
 - Proj prot
